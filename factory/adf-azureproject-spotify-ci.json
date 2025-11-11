@@ -1,0 +1,9 @@
+{
+	"name": "adf-azureproject-spotify-ci",
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "7a0233b0-097d-4d73-880d-c66ac9c7afea",
+		"tenantId": "2c9ee240-0daa-4b55-b3c4-151e22bd0f1c"
+	}
+}
